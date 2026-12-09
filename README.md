@@ -2,19 +2,19 @@
 
 # Hi, I'm Mobashara Shoshi
 
-Computer Science Student | Aspiring Software Engineer
+Computer Science graduate
 
-I am a Computer Science student with a strong interest in software engineering, machine learning, and backend development. I enjoy building practical applications, learning new technologies, and solving real-world problems through programming.
+I am a Computer Science student with a strong interest in Iot , robotics,machine learning and AI. I enjoy building practical applications, learning new technologies, and solving real-world problems through technology.
 
 ---
 
 ## About Me
 
 - Computer Science Student
-- Interested in Software Engineering and Artificial Intelligence
-- Currently learning Python, Machine Learning, Git, and Web Development
+- Interested in IOT , robotics, Machine learning and Artificial Intelligence
+- Currently learning Python, Machine Learning, Git .
 - Passionate about continuous learning and improving my development skills
-- Seeking internship and entry-level software engineering opportunities
+- Seeking internship and entry level engineering post.
 
 ---
 
@@ -24,11 +24,15 @@ I am a Computer Science student with a strong interest in software engineering, 
 - Python
 - HTML
 - CSS
+- C
+- C++
 
 **Tools**
 - Git
 - GitHub
 - Visual Studio Code
+- pycharm
+- Arduino 
 
 ---
 
@@ -50,7 +54,7 @@ A simple compiler developed as an academic project to understand compiler design
 - Data Structures and Algorithms
 - Machine Learning
 - Django
-- SQL
+- IOT 
 
 ---
 
