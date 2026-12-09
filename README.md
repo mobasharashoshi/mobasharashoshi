@@ -2,9 +2,7 @@
 
 # Hi, I'm Mobashara Shoshi
 
-Computer Science graduate
-
-I am a Computer Science student with a strong interest in Iot , robotics,machine learning and AI. I enjoy building practical applications, learning new technologies, and solving real-world problems through technology.
+I am a Computer Science graduate with a little expertise in Iot , robotics,machine learning and AI. I enjoy building practical applications, learning new technologies, and solving real-world problems through technology.
 
 ---
 
